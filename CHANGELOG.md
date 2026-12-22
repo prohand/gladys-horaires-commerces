@@ -10,6 +10,10 @@ the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.0.6] - 2026-12-22
+
+- Maintenance release, no functional change.
+
 ## [1.0.5] - 2026-11-16
 
 - Maintenance release, no functional change.
@@ -58,7 +62,8 @@ the version's GitHub Release.
   multi-arch image build, Release and GitHub releases workflows, Dependabot.
 - `SECURITY.md` and `CLAUDE.md`.
 
-[Unreleased]: https://github.com/prohand/gladys-horaires-commerces/compare/v1.0.5...HEAD
+[Unreleased]: https://github.com/prohand/gladys-horaires-commerces/compare/v1.0.6...HEAD
+[1.0.6]: https://github.com/prohand/gladys-horaires-commerces/compare/v1.0.5...v1.0.6
 [1.0.5]: https://github.com/prohand/gladys-horaires-commerces/compare/v1.0.4...v1.0.5
 [1.0.4]: https://github.com/prohand/gladys-horaires-commerces/compare/v1.0.3...v1.0.4
 [1.0.3]: https://github.com/prohand/gladys-horaires-commerces/compare/v1.0.2...v1.0.3
