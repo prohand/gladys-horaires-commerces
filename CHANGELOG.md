@@ -10,6 +10,8 @@ the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.0.7] - 2026-12-27
+
 ### Fixed
 
 - Memory growth: the date formatters are now reused instead of being created again for every date, which could fill the memory of the container over time.
@@ -66,7 +68,8 @@ the version's GitHub Release.
   multi-arch image build, Release and GitHub releases workflows, Dependabot.
 - `SECURITY.md` and `CLAUDE.md`.
 
-[Unreleased]: https://github.com/prohand/gladys-horaires-commerces/compare/v1.0.6...HEAD
+[Unreleased]: https://github.com/prohand/gladys-horaires-commerces/compare/v1.0.7...HEAD
+[1.0.7]: https://github.com/prohand/gladys-horaires-commerces/compare/v1.0.6...v1.0.7
 [1.0.6]: https://github.com/prohand/gladys-horaires-commerces/compare/v1.0.5...v1.0.6
 [1.0.5]: https://github.com/prohand/gladys-horaires-commerces/compare/v1.0.4...v1.0.5
 [1.0.4]: https://github.com/prohand/gladys-horaires-commerces/compare/v1.0.3...v1.0.4
