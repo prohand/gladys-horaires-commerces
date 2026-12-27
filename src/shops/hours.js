@@ -17,6 +17,8 @@
 // container: the stores are in France, the container runs in UTC.
 // -----------------------------------------------------------------------------
 
+import { dateFormatter } from '../dateFormatter.js';
+
 const DAYS = ['mo', 'tu', 'we', 'th', 'fr', 'sa', 'su'];
 const DAY_MINUTES = 24 * 60;
 /** How far ahead the next opening is looked for: a week and a day. */
@@ -155,7 +157,7 @@ export function frenchHolidays(year) {
 /** Date and time of an instant on a given clock. */
 export function localTime(date, timeZone) {
   const parts = Object.fromEntries(
-    new Intl.DateTimeFormat('en-GB', {
+    dateFormatter('en-GB', {
       timeZone,
       year: 'numeric',
       month: '2-digit',
