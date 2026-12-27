@@ -23,6 +23,7 @@ import { FEATURES, OSM_PREFIX, PARAMS, storeIds } from '../devices/index.js';
 import { localize, pick } from '../i18n.js';
 import { autoSearch } from './finder.js';
 import { formatRanges, parseOpeningHours, storeStatus, upcomingDays } from './hours.js';
+import { dateFormatter } from '../dateFormatter.js';
 
 const logger = createLogger({ name: 'stores' });
 
@@ -376,7 +377,7 @@ export function describeWhen(next, language, timeZone = TIME_ZONE) {
       es: `mañana a las ${next.time}`,
     });
   }
-  const day = new Intl.DateTimeFormat(language, { weekday: 'long', timeZone }).format(next.at);
+  const day = dateFormatter(language, { weekday: 'long', timeZone }).format(next.at);
   return pick(language, {
     en: `on ${day} at ${next.time}`,
     fr: `${day} à ${next.time}`,

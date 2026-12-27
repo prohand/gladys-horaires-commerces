@@ -23,6 +23,7 @@ import {
   describeWhen,
 } from '../shops/stores.js';
 import { formatRanges } from '../shops/hours.js';
+import { dateFormatter } from '../dateFormatter.js';
 
 export const WIDGET_KEYS = { STORE_HOURS: 'store_hours' };
 
@@ -41,9 +42,7 @@ function nextDaysSetting(value) {
 function dayLabel(day, language) {
   // The weekday from Intl, the day number added here: the order Intl picks
   // for both together changes with the ICU version of the runtime.
-  const weekday = new Intl.DateTimeFormat(language, { weekday: 'long', timeZone: 'UTC' }).format(
-    day.date,
-  );
+  const weekday = dateFormatter(language, { weekday: 'long', timeZone: 'UTC' }).format(day.date);
   const number = day.date.getUTCDate();
   let label =
     day.dayOffset === 1
